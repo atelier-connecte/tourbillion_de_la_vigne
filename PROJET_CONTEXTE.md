@@ -91,7 +91,7 @@ tourbillon-de-la-vigne/
 
 ### ✅ Stables (ne pas toucher sans raison)
 
-- Site vitrine : hero, présentation Pierre & Virginie, carte du moment (dynamique), infos pratiques, footer
+- Site vitrine : hero, présentation Julien & Camille, carte du moment (dynamique), infos pratiques, footer
 - Formulaire de réservation avec validation HTML5 + vérification capacités
 - Enregistrement réservations en localStorage
 - Envoi emails automatique (confirmation client + notification restaurant)
@@ -205,6 +205,12 @@ Tout autre fichier .md va dans _archives/.
 
 ---
 
-*Template source : METHODO/PROJET_CONTEXTE_TEMPLATE.md*
-*Rempli avec : Cascade (mode reprise projet)*
-*Lu par : Cascade à chaque début de session*
+## 10. AUDIT DE REPRISE (2026-08-06)
+
+**Constat :** `git status` propre, doc cohérente avec la structure de fichiers. Dossier `_contact/` présent à la racine (`CADRAGE_STRATEGIQUE.md`, `PROCHAINES_ETAPES.md`, un export Notion) — non listé en section 7, à vérifier s'il doit être versé au backlog ou archivé.
+
+**Backlog additionnel (reprise) :**
+1. Le backlog section 9 point 1 ("Déployer sur GitHub Pages") — vérifier s'il a été fait depuis (aucune trace de déploiement dans ce fichier ni dans CHANGELOG.md à confirmer).
+2. Fichiers `_contact/` non déclarés en section 7 (FICHIERS DE DOCUMENTATION AUTORISÉS) — clarifier leur statut (cadrage commercial à part, ou à fusionner/archiver).
+3. Pas de `graphify-out/` — non initialisé, site à 4 fichiers de code, sous le seuil critique mais à considérer si le projet passe en développement réel (post-validation client).
+4. Le pied de page mentionne "Rempli avec : Cascade" / "Lu par : Cascade" — outil abandonné selon la méthode actuelle (Claude Code), à corriger si le projet reprend.

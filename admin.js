@@ -260,7 +260,7 @@ async function sendClientConfirmationEmail(reservation) {
             client_phone: reservation.phone,
             client_message: reservation.message || 'Aucun message spécial',
             restaurant_name: 'Le Tourbillon de la Vigne',
-            restaurant_team: 'Pierre & Virginie'
+            restaurant_team: 'Julien & Camille'
         };
 
         await emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_CLIENT, templateParams);
@@ -397,7 +397,7 @@ const DEFAULT_MENU = {
             dishes: [
                 { id: 'a1', name: 'Olives de Nyons bio', description: '', price: '3,50€' },
                 { id: 'a2', name: 'Gaspacho de carottes', description: '', price: '4,50€' },
-                { id: 'a3', name: 'Saucisson sec de la ferme de Montchervet (69)', description: 'beurre cru de l\'Ain, cornichons', price: '7,50€' }
+                { id: 'a3', name: 'Saucisson sec de la ferme des Trois Chênes (69)', description: 'beurre cru de l\'Ain, cornichons', price: '7,50€' }
             ]
         },
         {
@@ -407,8 +407,8 @@ const DEFAULT_MENU = {
                 { id: 'p1', name: 'Crème de butternut rôties', description: 'burrata & noix', price: '8€' },
                 { id: 'p2', name: 'Topinambours caramélisés', description: 'sabayon café', price: '9,50€' },
                 { id: 'p3', name: 'Œuf coulant façon meurette', description: '(végétarien possible)', price: '11€' },
-                { id: 'p4', name: 'Pâté en croute', description: 'de la Boucherie Paupiette', price: '12€' },
-                { id: 'p5', name: 'Assiette de fromages', description: 'fromagerie Au chien sous la table', price: '7,50€ / 13€' },
+                { id: 'p4', name: 'Pâté en croute', description: 'de la Boucherie Lafontaine', price: '12€' },
+                { id: 'p5', name: 'Assiette de fromages', description: 'fromagerie du Vieux Pressoir', price: '7,50€ / 13€' },
                 { id: 'p6', name: 'Rôti de cochon façon tonnato', description: 'câpres, pickles', price: '13€' },
                 { id: 'p7', name: 'Croziflette végé', description: 'reblochon bio et poireaux caramélisés', price: '16€' }
             ]
@@ -419,7 +419,7 @@ const DEFAULT_MENU = {
             dishes: [
                 { id: 'd1', name: 'Brownie (chocolat bio 70%)', description: 'crème anglaise au piment d\'Espelette', price: '8€' },
                 { id: 'd2', name: 'Tarte poire amandine aux noisettes', description: '', price: '8€' },
-                { id: 'd3', name: 'Fromage blanc de la laiterie Carrier (07)', description: 'coulis de framboise Saveurs du Vercors', price: '7€' }
+                { id: 'd3', name: 'Fromage blanc de la laiterie du Plateau (07)', description: 'coulis de framboise Vergers de Saison', price: '7€' }
             ]
         }
     ]
