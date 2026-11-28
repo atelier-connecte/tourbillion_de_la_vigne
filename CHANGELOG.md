@@ -4,6 +4,18 @@
 
 ---
 
+## 24 novembre 2026 | Rangement | Mise à plat (v7.7, lot 6)
+
+2026-11-24 — Mise à plat (v7.7, lot 6) : statut unique En pause
+
+---
+
+## 10 novembre 2026 | Rangement | Tri des projets (lot 3)
+
+Pause propre : statut En pause, ligne de reprise écrite (confirmer le déploiement et la validation du client). Export Notion « Le Tourbillon de la Vigne » rangé de _contact\ vers docs\ (rien supprimé). Code non touché.
+
+---
+
 ## 14 avril 2026 | Admin Réservations | Suppression des réservations annulées
 
 **Objectif :** Permettre au restaurant de supprimer en un clic les réservations annulées depuis l’interface admin.

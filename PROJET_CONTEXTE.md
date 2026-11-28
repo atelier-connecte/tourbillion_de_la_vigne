@@ -12,6 +12,21 @@
 
 ---
 
+## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
+
+```
+STATUT DU PROJET : En pause
+REPRISE : confirmer si le site de démo est déjà en ligne et si le gérant du restaurant valide le projet de refonte
+IDÉES PARQUÉES :
+  - Déployer sur GitHub Pages (fait ou non : à confirmer)
+  - Externaliser les styles admin vers styles.css
+  - Créer un README.md
+  - Production future si le client valide : Zenchef, SnapWidget, authentification admin
+```
+*(Bloc ajouté le 2026-10-30, validé par Kinder.)*
+
+---
+
 ## 1. IDENTITÉ DU PROJET
 
 | Champ | Valeur |
@@ -19,9 +34,9 @@
 | Nom | Le Tourbillon de la Vigne |
 | Type | Site vitrine statique (démo de vente) |
 | Objectif en 1 phrase | Envoyer un lien de démo au gérant du restaurant pour lui donner envie de valider le projet de refonte de son site Wix |
-| Statut | En développement (démo) |
+| Statut | En pause (démo prête, attend la réponse du client ; pause décidée au tri du 2026-11-10) |
 | Utilisateurs actuels | 1 (Valentin, testeur unique) |
-| Dernière mise à jour de ce fichier | 14 avril 2026 |
+| Dernière mise à jour de ce fichier | 2026-11-24 |
 
 ---
 
@@ -73,7 +88,6 @@ tourbillon-de-la-vigne/
 ├── script.js                  (formulaire + localStorage — 107 lignes)
 ├── admin.js                   (gestion réservations + démo — 269 lignes)
 ├── PROJET_CONTEXTE.md         (ce fichier)
-├── STACK_STANDARD.md
 └── CHANGELOG.md
 ```
 
@@ -184,7 +198,6 @@ En production future (si client valide) :
 | CHANGELOG.md | Historique des missions terminées |
 | BUGS.md | Bugs connus et leur statut (vide pour l'instant) |
 | README.md | Présentation du projet (à créer si nécessaire) |
-| STACK_STANDARD.md | Stack de référence |
 
 Tout autre fichier .md va dans _archives/.
 
