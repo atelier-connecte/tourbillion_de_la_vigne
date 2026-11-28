@@ -35,6 +35,7 @@ IDÉES PARQUÉES :
 | Type | Site vitrine statique (démo de vente) |
 | Objectif en 1 phrase | Envoyer un lien de démo au gérant du restaurant pour lui donner envie de valider le projet de refonte de son site Wix |
 | Statut | En pause (démo prête, attend la réponse du client ; pause décidée au tri du 2026-11-10) |
+| Publié | en ligne (https://atelier-connecte.github.io/tourbillion_de_la_vigne/), vérifié le 2026-11-28 |
 | Utilisateurs actuels | 1 (Valentin, testeur unique) |
 | Dernière mise à jour de ce fichier | 2026-11-24 |
 
