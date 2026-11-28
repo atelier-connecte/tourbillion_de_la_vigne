@@ -180,7 +180,7 @@ Pause propre : statut En pause, ligne de reprise écrite (confirmer le déploiem
 
 **Configuration manuelle requise :**
 1. Créer compte sur emailjs.com
-2. Connecter service Gmail (atelierconnecte.contact@gmail.com)
+2. Connecter service Gmail (adresse du projet)
 3. Créer 2 templates avec variables {{to_name}}, {{reservation_date}}, {{client_phone}}, etc.
 4. Récupérer Service ID, Template Client ID, Template Restaurant ID, Public Key
 5. Remplacer constantes dans script.js et index.html
