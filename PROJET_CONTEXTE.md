@@ -18,8 +18,6 @@
 STATUT DU PROJET : En pause
 REPRISE : confirmer si le site de démo est déjà en ligne et si le gérant du restaurant valide le projet de refonte
 IDÉES PARQUÉES :
-  - Déployer sur GitHub Pages (fait ou non : à confirmer)
-  - Externaliser les styles admin vers styles.css
   - Créer un README.md
   - Production future si le client valide : Zenchef, SnapWidget, authentification admin
 ```

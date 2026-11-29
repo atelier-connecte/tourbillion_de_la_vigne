@@ -4,6 +4,13 @@
 
 ---
 
+## 29 novembre 2026 | Rangement | Ménage des idées parquées (accord de Kinder : « Oui, retire les 10 »)
+
+- Retirée : « Déployer sur GitHub Pages (fait ou non : à confirmer) » (fait, le site répond en ligne le 2026-11-29)
+- Retirée : « Externaliser les styles admin vers styles.css » (fait, aucun style dans admin.html ni admin.js)
+
+---
+
 ## 24 novembre 2026 | Rangement | Mise à plat (v7.7, lot 6)
 
 2026-11-24 — Mise à plat (v7.7, lot 6) : statut unique En pause
