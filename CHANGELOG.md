@@ -4,6 +4,12 @@
 
 ---
 
+## 30 novembre 2026 | Rangement | Fiche remise d'aplomb (accord de Kinder : « Oui, corrige les fiches »)
+
+- Type écrit devant 1 ligne d'idées (décision 46 de Pilotage).
+
+---
+
 ## 29 novembre 2026 | Rangement | Ménage des idées parquées (accord de Kinder : « Oui, retire les 10 »)
 
 - Retirée : « Déployer sur GitHub Pages (fait ou non : à confirmer) » (fait, le site répond en ligne le 2026-11-29)

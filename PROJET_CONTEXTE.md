@@ -18,7 +18,7 @@
 STATUT DU PROJET : En pause
 REPRISE : confirmer si le site de démo est déjà en ligne et si le gérant du restaurant valide le projet de refonte
 IDÉES PARQUÉES :
-  - Créer un README.md
+  - [À faire] Créer un README.md
   - Production future si le client valide : Zenchef, SnapWidget, authentification admin
 ```
 *(Bloc ajouté le 2026-10-30, validé par Kinder.)*
