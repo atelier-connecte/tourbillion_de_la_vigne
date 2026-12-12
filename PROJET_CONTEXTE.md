@@ -16,7 +16,14 @@
 
 ```
 STATUT DU PROJET : En pause
-REPRISE : confirmer si le site de démo est déjà en ligne et si le gérant du restaurant valide le projet de refonte
+MISSION : aucune
+REPRISE
+  Fait : démo en ligne (GitHub Pages, vérifiée le 2026-11-28), réservation et espace admin en place
+  Reste : réponse du gérant du restaurant sur le projet de refonte
+  Prochaine action : Aucune : projet en pause (décision de Kinder, 2026-12-12) ; à sa reprise : le gérant du restaurant valide-t-il le projet de refonte ?
+  Branche : main (dépôt tourbillon-de-la-vigne)
+  Date : 2026-12-12
+SERVICES : section 2
 IDÉES PARQUÉES :
   - [À faire] Créer un README.md
   - Production future si le client valide : Zenchef, SnapWidget, authentification admin
@@ -59,12 +66,15 @@ IDÉES PARQUÉES :
 - Outil de liaison avec le code : JSON.parse / JSON.stringify
 - Lancement en local : Automatique (navigateur)
 
-**Services externes :**
-- Comptes utilisateurs : Aucun (démo)
-- Stockage fichiers : CDN Wix (images hébergées sur static.wixstatic.com)
-- Envoi emails : EmailJS (confirmation client + notification restaurant)
-- Mise en ligne : GitHub Pages
-- Autres : Google Maps (lien externe), Instagram (lien externe)
+**Services** (R84 ; aucun service = « aucun » ; jamais de clé ici)
+
+| Service | À quoi il sert | Outil d'accès | État de connexion |
+|---|---|---|---|
+| GitHub Pages | Mise en ligne de la démo | gh | connecté (2026-12-12) |
+| EmailJS | Envoi des emails (confirmation client, notification restaurant) | à vérifier | à vérifier |
+| CDN Wix | Hébergement des images (static.wixstatic.com) | à vérifier | à vérifier |
+
+Autres (liens externes, pas des services) : Google Maps, Instagram. Comptes utilisateurs : aucun (démo).
 
 **Décision validée — Écart avec STACK_STANDARD.md :**
 - Choix HTML/CSS/JS pur au lieu d'Angular : démo rapide sans dépendances, déploiement GitHub Pages gratuit, présentation à un client non technique
@@ -216,6 +226,10 @@ Tout autre fichier .md va dans _archives/.
 4. ⚠️ **Production future (si client valide)** — Intégrer Zenchef, SnapWidget, EmailJS, authentification admin
 
 ---
+
+### Sorti du bloc STATUT le 2026-12-12
+
+REPRISE (ancienne) : confirmer si le site de démo est déjà en ligne et si le gérant du restaurant valide le projet de refonte
 
 ## 10. AUDIT DE REPRISE (2026-08-06)
 
