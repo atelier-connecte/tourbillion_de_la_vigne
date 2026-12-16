@@ -10,9 +10,12 @@
 > Toute décision technique qui le contredit est interdite.
 > Si une demande sort de ce cadre : poser UNE question avant d'agir.
 
+**Famille** : Client
+**Dernière mise à jour** : 2026-12-16
+
 ---
 
-## STATUT — fait foi pour les statuts (lu par Pilotage et par le tableau de mission)
+## STATUT — fait foi pour les statuts (lu par Pilotage)
 
 ```
 STATUT DU PROJET : En pause
@@ -22,17 +25,16 @@ REPRISE
   Reste : réponse du gérant du restaurant sur le projet de refonte
   Prochaine action : Aucune : projet en pause (décision de Kinder, 2026-12-12) ; à sa reprise : le gérant du restaurant valide-t-il le projet de refonte ?
   Branche : main (dépôt tourbillon-de-la-vigne)
-  Date : 2026-12-12
+  Date : 2026-12-16
 SERVICES : section 2
 IDÉES PARQUÉES :
   - [À faire] Créer un README.md
   - Production future si le client valide : Zenchef, SnapWidget, authentification admin
 ```
-*(Bloc ajouté le 2026-10-30, validé par Kinder.)*
 
 ---
 
-## 1. IDENTITÉ DU PROJET
+## 1. IDENTITÉ
 
 | Champ | Valeur |
 |---|---|
@@ -42,11 +44,12 @@ IDÉES PARQUÉES :
 | Statut | En pause (démo prête, attend la réponse du client ; pause décidée au tri du 2026-11-10) |
 | Publié | en ligne (https://atelier-connecte.github.io/tourbillion_de_la_vigne/), vérifié le 2026-11-28 |
 | Utilisateurs actuels | 1 (Valentin, testeur unique) |
-| Dernière mise à jour de ce fichier | 2026-11-24 |
+| Famille | Client |
+| Dernière mise à jour de ce fichier | 2026-12-16 |
 
 ---
 
-## 2. STACK TECHNIQUE
+## 2. STACK ET SERVICES
 
 > Tout ce qui n'est pas listé ici ne doit pas être utilisé sans validation.
 
@@ -90,12 +93,12 @@ Autres (liens externes, pas des services) : Google Maps, Instagram. Comptes util
 ```
 tourbillon-de-la-vigne/
 ├── .git/
-├── assets/                    (vide — pas d'images locales prévues)
-├── index.html                 (site principal — 362 lignes)
-├── admin.html                 (tableau de bord réservations — 64 lignes)
-├── styles.css                 (styles partagés + admin — ~1247 lignes)
-├── script.js                  (formulaire + localStorage — 107 lignes)
-├── admin.js                   (gestion réservations + démo — 269 lignes)
+├── assets/                    (logo_atelier.jpg)
+├── index.html                 (site principal — 293 lignes)
+├── admin.html                 (tableau de bord réservations — 142 lignes)
+├── styles.css                 (styles partagés + admin — 1667 lignes)
+├── script.js                  (formulaire + localStorage — 322 lignes)
+├── admin.js                   (gestion réservations + démo — 596 lignes)
 ├── PROJET_CONTEXTE.md         (ce fichier)
 └── CHANGELOG.md
 ```
@@ -111,6 +114,8 @@ tourbillon-de-la-vigne/
 ---
 
 ## 4. FONCTIONNALITÉS
+
+> Confrontée au code le 2026-12-16 (graphe du 2026-09-07, lecture rapide). Écarts : tailles de fichiers de la section 3 mises à jour ; admin.html ne contient plus de style en ligne (la décision de la section 6 sur les styles inline n'est plus vraie dans le code : à vérifier par Kinder).
 
 ### ✅ Stables (ne pas toucher sans raison)
 
@@ -238,5 +243,5 @@ REPRISE (ancienne) : confirmer si le site de démo est déjà en ligne et si le 
 **Backlog additionnel (reprise) :**
 1. Le backlog section 9 point 1 ("Déployer sur GitHub Pages") — vérifier s'il a été fait depuis (aucune trace de déploiement dans ce fichier ni dans CHANGELOG.md à confirmer).
 2. Fichiers `_contact/` non déclarés en section 7 (FICHIERS DE DOCUMENTATION AUTORISÉS) — clarifier leur statut (cadrage commercial à part, ou à fusionner/archiver).
-3. Pas de `graphify-out/` — non initialisé, site à 4 fichiers de code, sous le seuil critique mais à considérer si le projet passe en développement réel (post-validation client).
+3. `graphify-out/` existe (graphe du 2026-09-07, antérieur au dernier commit du 2026-12-12 : à mettre à jour à l'étape graphes).
 4. Le pied de page mentionne "Rempli avec : Cascade" / "Lu par : Cascade" — outil abandonné selon la méthode actuelle (Claude Code), à corriger si le projet reprend.

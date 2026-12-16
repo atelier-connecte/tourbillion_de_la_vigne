@@ -4,6 +4,12 @@
 
 ---
 
+## 16 décembre 2026 | Rangement | Remise à plat de la fiche
+
+2026-12-16 : remise à plat de la fiche (mission Remise à plat des fiches)
+
+---
+
 ## 30 novembre 2026 | Rangement | Fiche remise d'aplomb (accord de Kinder : « Oui, corrige les fiches »)
 
 - Type écrit devant 1 ligne d'idées (décision 46 de Pilotage).
